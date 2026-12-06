@@ -1,7 +1,11 @@
-Três mitos sobre IA no atendimento pelo WhatsApp.
+3 mitos sobre IA no WhatsApp — e o que acontece de verdade.
 
-A IA não responde qualquer coisa: ela usa as informações da sua empresa e segue regras que você aprova. O cliente não se incomoda: ele quer resposta rápida e certa, e pode pedir para falar com uma pessoa a qualquer momento. E não é preciso trocar de número: funciona no número que o cliente já conhece, pela API oficial do WhatsApp Business.
+Mito 1: “Meu cliente não gosta de falar com robô.” O cliente quer resposta rápida e certa — e pode pedir para falar com uma pessoa a qualquer momento. Quando a conversa pede uma pessoa, a IA passa para a equipe com o histórico completo.
+Mito 2: “A IA vai responder qualquer coisa.” Ela responde só com base no conteúdo que definimos juntos, e passa para a sua equipe quando a pergunta foge disso. As conversas ficam registradas para revisão.
+Mito 3: “Vou ter que trocar de número.” Funciona no número que o cliente já conhece, pela API oficial do WhatsApp Business. Nada de número novo.
 
-Quer ver como ficaria na sua empresa? O link está na bio.
+Exemplo real: o paciente pergunta se a clínica atende aos sábados. A IA responde que sim, das 8h às 12h, agenda sábado às 9h e envia um lembrete na sexta à tarde. É assim que a assistente Íris trabalha no WhatsApp da Dra. Jordana Sandes, em Goiânia.
 
-#ManageCode #IAnoWhatsApp #InteligenciaArtificial #Atendimento #Goiania
+Chama no direct com a palavra DIAGNÓSTICO e a gente desenha como a IA ficaria no seu WhatsApp.
+
+#ManageCode #Goiania #IAnoWhatsApp #AtendimentoWhatsApp #ClinicasGoiania #SistemaParaClinicas #PequenasEmpresas #AutomacaoWhatsApp
