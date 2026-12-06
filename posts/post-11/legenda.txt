@@ -1,7 +1,13 @@
-Antes de contratar qualquer sistema, faça estas cinco perguntas ao fornecedor.
+5 perguntas que separam um bom fornecedor de uma dor de cabeça.
 
-De quem é o código? O que está incluso no preço? Como vou acompanhar o projeto? E se eu quiser trocar de fornecedor? Quem atende depois da entrega?
+1. De quem é o código? Tem que ser da sua empresa, com acessos e documentação no seu nome.
+2. Preço e prazo estão fechados antes de começar? Nenhum desenvolvimento começa sem escopo e investimento aprovados.
+3. Como eu acompanho o projeto? Entregas parciais, validadas com você, não um mês de silêncio.
+4. E se eu quiser trocar de fornecedor? Com código, acessos e documentação, você não fica preso a ninguém.
+5. Quem atende depois da entrega? Plano de Evolução: monitoramento, backups, segurança e melhorias todo mês.
 
-Fornecedor bom responde sem rodeio. Salve este post para a próxima reunião.
+Na Manage Code, essas 5 respostas vêm antes da primeira linha de código. É o método em 4 etapas: Entender, Planejar, Construir, Evoluir.
 
-#ManageCode #ConsultoriaDeTecnologia #DesenvolvimentoDeSoftware #PequenasEmpresas #Goiania
+Chama no direct com a palavra DIAGNÓSTICO e a gente faz essas 5 perguntas sobre a sua operação, numa conversa de 30 minutos sem custo.
+
+#ManageCode #Goiania #PequenasEmpresas #SistemaSobMedida #SoftwareSobMedida #SitesGoiania #EmpresasGoiania #DiagnosticoGratuito
