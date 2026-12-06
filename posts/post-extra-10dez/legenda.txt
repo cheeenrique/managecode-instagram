@@ -1,0 +1,11 @@
+1 agendamento perdido por dia. Faça a conta com a gente.
+
+Uma clínica que perde 1 agendamento por dia, 22 dias por mês, perde 22 atendimentos por mês. Multiplique pelo ticket médio da consulta. Esse é o custo de deixar o WhatsApp sem resposta fora do horário.
+
+Na Manage Code, a IA no WhatsApp responde a qualquer hora, qualifica e agenda — no número que o paciente já conhece, pela API oficial. Exemplo real do nosso site: o paciente pergunta se atendem aos sábados, a IA responde que sim, das 8h às 12h, e agenda sábado às 9h, com lembrete na sexta à tarde. Quando a conversa pede uma pessoa, ela passa para a equipe com o histórico completo.
+
+Agenda online, confirmação de consultas pelo WhatsApp e aplicativo para pacientes: é o que a gente constrói para clínicas e saúde em Goiânia.
+
+Chama no direct com a palavra DIAGNÓSTICO e a gente faz a conta da sua clínica, numa conversa de 30 minutos sem custo.
+
+#ManageCode #Goiania #ClinicasGoiania #SistemaParaClinicas #IAnoWhatsApp #AtendimentoWhatsApp #AgendaOnline #PequenasEmpresas
