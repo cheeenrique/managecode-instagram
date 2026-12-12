@@ -1,0 +1,11 @@
+Seu site está seguro? Veja o que um atacante veria nele antes que ele veja.
+
+Apresentamos o ManageScan, o diagnóstico de segurança da Manage Code para o site da sua empresa.
+
+Funciona assim: você autoriza, a gente verifica mais de 200 testes em minutos, sem derrubar o site, e você recebe uma nota de 0 a 100 com a lista do que é risco de verdade, na ordem do que corrigir primeiro. Cada falha grave é conferida por uma pessoa antes de chegar até você.
+
+Depois da correção, rodamos de novo e você vê a nota subir.
+
+Quer saber a nota do seu site? Chama no direct com a palavra SCAN.
+
+#SegurancaDigital #Pentest #ManageScan #ManageCode #SitesGoiania #EmpresasGoiania #Goiania #SistemasSobMedida
